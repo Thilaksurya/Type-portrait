@@ -2,7 +2,7 @@
 
 Turn any photo (or your webcam) into a portrait drawn entirely with text characters. It runs in the browser from a single HTML file, with no libraries and no server.
 
-**Live demo:** https://YOUR-USERNAME.github.io/type-portrait/
+**Live demo:** https://thilaksurya.github.io/Type-portrait/
 
 ## Features
 
